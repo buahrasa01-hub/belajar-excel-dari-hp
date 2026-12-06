@@ -1,7 +1,7 @@
 # Belajar Excel dari HP untuk Pemula — Google Sheets Gratis, Tanpa Laptop
 
 Panduan pendamping tutorial YouTube channel **Bu Ah** (@buah2891).
-Video: (menyusul)
+Video: https://youtu.be/uv_Z6rMbSWE
 
 Panduan ini: belajar spreadsheet dari HP memakai Google Sheets gratis —
 apa itu sel/baris/kolom, menyiapkan Sheets, input data rapi, rumus dasar
